@@ -20,6 +20,7 @@ class H3LengthFrames:
                         "max": 10000,  # Uncapped upper limit
                         "step": 17,  # UI arrow steps align with 17k + 5
                         "display": "number",
+                        "tooltip": "Desired length (in frames). H3's trained range is ~124-362",
                     },
                 ),
             }
@@ -48,6 +49,7 @@ class H3DurationToLength:
                         "max": 600.0,
                         "step": 0.5,
                         "display": "number",
+                        "tooltip": "Desired duration (in seconds). H3's trained range is ~5-15 seconds",
                     },
                 ),
                 "fps": (
@@ -58,6 +60,7 @@ class H3DurationToLength:
                         "max": 120.0,
                         "step": 0.01,
                         "display": "number",
+                        "tooltip": "Intended frame rate (min 1, max 120).",
                     },
                 ),
             }
